@@ -19,8 +19,10 @@ jdbc:mysql://localhost/jdbcprocdb?autoReconnect=false&amp;characterEncoding=utf8
 
 3. jdbc-proc version >=1.1-2
 
-4. mysql driver 5.1.22-1
+4. mysql driver 5.1.22-3
 
-  * driver - http://jdbc-proc.googlecode.com/files/mysql-connector-java-5.1.22-1.jar
+  * driver - https://github.com/payneteasy/jdbc-proc/blob/master/mysql-driver/mysql-connector-java-5.1.22-3-bin.jar?raw=true
 
-  * patch - http://jdbc-proc.googlecode.com/files/mysql-5.1.22-1.patch
+  * patch 1 - https://github.com/payneteasy/jdbc-proc/blob/master/mysql-driver/mysql-5.1.22-1.patch
+
+  * patch 2 - https://github.com/payneteasy/jdbc-proc/blob/master/mysql-driver/disable-autocommit.patch

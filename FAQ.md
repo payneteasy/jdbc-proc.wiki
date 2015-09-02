@@ -32,7 +32,7 @@ jdbc:mysql://localhost:3306/database
  &profileSQL=false
 ```
 
-  * Download https://jdbc-proc.googlecode.com/files/mysql-connector-java-5.1.22-3-bin.jar
+  * Download https://github.com/payneteasy/jdbc-proc/blob/master/mysql-driver/mysql-connector-java-5.1.22-3-bin.jar?raw=true
   * Install this file to maven repository:
 ```
 mvn install:install-file -DgroupId=mysql -DartifactId=mysql-connector-java \
@@ -41,5 +41,5 @@ mvn install:install-file -DgroupId=mysql -DartifactId=mysql-connector-java \
 ```
 
 This driver uses patches:
-  * https://jdbc-proc.googlecode.com/files/mysql-5.1.22-1.patch
-  * https://jdbc-proc.googlecode.com/files/disable-autocommit.patch
+  * https://github.com/payneteasy/jdbc-proc/blob/master/mysql-driver/mysql-5.1.22-1.patch
+  * https://github.com/payneteasy/jdbc-proc/blob/master/mysql-driver/disable-autocommit.patch

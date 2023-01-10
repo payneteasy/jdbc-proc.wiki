@@ -4,7 +4,7 @@ How to store Company simple entity to database
 
 <img src='http://yuml.me/diagram/scruffy/class/[Company%7Cid;name;].png' />
 
-```
+```java
 import javax.persistence.Column;
 import javax.persistence.Id;
 import java.io.Serializable;
@@ -45,7 +45,7 @@ public class Company {
 ```
 
 ### Create ICompanyDao ###
-```
+```java
 
 import com.googlecode.jdbcproc.daofactory.annotation.AStoredProcedure;
 
@@ -67,7 +67,7 @@ public interface ICompanyDao {
 ```
 
 ### Create mysql stored procedure ###
-```
+```sql
 delimiter $$
 
 create procedure create_company (
@@ -85,7 +85,7 @@ $$
 
 ### Register in spring-dao.xml ###
 
-```
+```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <beans xmlns="http://www.springframework.org/schema/beans"
        xmlns:aop="http://www.springframework.org/schema/aop"
@@ -122,7 +122,7 @@ $$
 ```
 
 ### Use it ###
-```
+```java
 public class CompanyDaoTest {
  
    public CompanyDaoTest(ICompanyDao aCompanyDao) {

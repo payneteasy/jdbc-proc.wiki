@@ -14,7 +14,7 @@ ALTER USER jdbcproc CREATEDB;
 ```
 ### Create maven project ###
 
-```sql
+```bash
 mvn archetype:generate -B                               \
     -DarchetypeGroupId=com.googlecode.jdbc-proc         \
     -DarchetypeArtifactId=jdbc-proc-archetype           \

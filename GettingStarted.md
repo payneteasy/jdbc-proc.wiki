@@ -1,11 +1,11 @@
 ### Create mysql user and grants all privileges to jdbcprocdb database ###
 
-```
+```sql
 GRANT ALL PRIVILEGES ON jdbcprocdb.* TO 'jdbcproc'@'localhost' IDENTIFIED BY 'jdbcproc' WITH GRANT OPTION;
 ```
 
 ### For postgresql ###
-```
+```sql
 CREATE USER jdbcproc WITH PASSWORD 'jdbcproc';
 GRANT ALL PRIVILEGES ON DATABASE jdbcprocdb TO jdbcproc WITH GRANT OPTION;
 GRANT ALL PRIVILEGES ON DATABASE jdbcproc TO jdbcproc WITH GRANT OPTION;
@@ -14,7 +14,7 @@ ALTER USER jdbcproc CREATEDB;
 ```
 ### Create maven project ###
 
-```
+```sql
 mvn archetype:generate -B                               \
     -DarchetypeGroupId=com.googlecode.jdbc-proc         \
     -DarchetypeArtifactId=jdbc-proc-archetype           \
